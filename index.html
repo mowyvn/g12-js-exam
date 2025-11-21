@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+    <head>
+        <title>Portfolio</title>
+        <script src="main.js"></script>
+        <link rel="stylesheet" href="main.css">
+    </head>
+    <body>
+        <div class="top_menu">
+            <p class="topM_text" onclick="goIntro(intro)">INTRO</p>
+            <p class="topM_text" onclick="goAbtme(aboutMe)">ABOUT ME</p>
+            <p class="topM_text" onclick="goSkills(skills)">SKILLS</p>
+        </div>
+        <div class="pContainer">
+            <div style="height: 75px;"></div>
+            <div id="intro" class="paper">
+                <div class="flex">
+                    <div style="margin-top: 160px;">
+                        <p class="introT">Hallo!</p>
+                        <p class="introT">I am <span style="color: cyan;">Ivan</span></p>
+                        <p class="introT">I like <span style="color: rgb(0, 156, 156);">Computer Programming</span></p>
+                    </div>
+                    <img id="intP" src="intrP.png">
+                </div>
+            </div>
+            <div id="aboutMe" class="paper">
+                <p id="abtMe">About Me</p>
+                <div class="flex">
+                    <img class="pMe" src="pMe.png">
+                    <div>
+                        <p id="name">IVAN ISAAC B. LAGANZON</p>
+                        <button id="inf" onclick="showInf()">Information</button>
+                    </div>
+                </div>
+                <div class="infDiv">
+                    <div class="flex">
+                        <div class="infTxt">
+                            <p id="age"></p>
+                            <p id="sex"></p>
+                            <p id="height"></p>
+                            <p id="weight"></p>
+                        </div>
+                        <div class="infTxt2">
+                            <p id="cNo"></p>
+                            <p id="gml"></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div id="skills" class="paper" >
+                <p id="skillsT">Skills</p>
+                <p id="sklTs">Knows the <span style="color: aqua;">Basics</span> of:</p>
+                <p id="sklTs2">HTML<img class="sP" src="html.png"></p>
+                <p id="sklTs2">Java<img class="sP" src="java.png"></p>
+                <p id="sklTs2">Mobile App Development<img class="sP" src="app.png"></p>
+                <p id="sklTs2">C#<img class="sP" src="csharp.png"></p>
+                <p id="sklTs2">Java Script<img class="sP" src="js.png"></p>
+            </div>
+        </div>
+    </body>
+</html>
